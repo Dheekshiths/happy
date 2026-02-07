@@ -1,0 +1,73 @@
+I need to build a mobile-first Valentine's Day website using Next.js (App Router) and Tailwind CSS. Please act as a Senior Frontend Developer and provide the full code structure.
+
+Here are the specific requirements:
+
+1. Tech Stack & Setup:
+
+Use Next.js 14+ with Tailwind CSS.
+
+Use three.js, @react-three/fiber, and @react-three/drei for 3D elements.
+
+Assume I have a 3D model located at /public/character.fbx.
+
+2. Visual Style (Aesthetic):
+
+Theme: Soft, minimalist, and romantic.
+
+Colors: Use a background of very soft pink (e.g., bg-rose-50) with accents of deep red/pink (e.g., text-rose-600) for text and buttons.
+
+Typography: rounded, friendly fonts.
+
+Layout: Full-screen mobile layout, centered content.
+
+3. The 3D Component (Experience.tsx):
+
+Create a component that loads the .fbx file using useFBX.
+
+The character should be looking at the camera.
+
+If the FBX contains animations, play the first animation (which is a "Hi/Wave" animation) using useAnimations.
+
+Add soft ambient lighting and a directional light so the model looks good but soft.
+
+4. The UI & Logic (Page.tsx):
+
+Overlay the HTML UI on top of the 3D Canvas.
+
+Text: A cute header asking: "Will you be my Valentine?"
+
+Buttons: Two buttons below the text: "Yes" and "No".
+
+"No" Button Logic: This is critical. When the user hovers over (or touches) the "No" button, it must instantly move to a random position on the screen so it cannot be clicked. Use absolute positioning and React state for top/left coordinates.
+
+"Yes" Button Logic: When clicked, replace the text/buttons with a celebration message (e.g., "Yay! See you on the 14th! <3") and maybe trigger some confetti if possible.
+
+Please provide the code for:
+
+The npm install command for dependencies.
+
+The Model component.
+
+The Main Page component combining the 3D scene and the interactive UI.
+
+Pre-requisites for you
+Before you run that code, make sure you actually have an .fbx file.
+
+Get a Model: If you don't have one, go to Mixamo (free from Adobe).
+
+Pick a character.
+
+Search for a "Waving" animation.
+
+Download it as FBX Binary (.fbx).
+
+Place the file: Rename it to character.fbx and put it inside your Next.js public/ folder.
+
+What to expect from Copilot
+Copilot will likely give you:
+
+Dependencies: It will tell you to install three @types/three @react-three/fiber @react-three/drei framer-motion (framer-motion makes the button movement smoother).
+
+Model Component: It will write a script extracting the animations from the FBX and using a useEffect to play actions[names[0]].play().
+
+Math.random() Logic: It will generate a function to calculate random top and left values between 0% and 90% to keep the button on screen but away from the cursor.

@@ -124,7 +124,7 @@ export default function QuestionPage() {
               fontFamily: 'Arial, sans-serif',
             }}
           >
-            What do you wanna see Something?
+            do you wanna see Something unexpected?
           </motion.h1>
 
           {/* Buttons */}
@@ -139,7 +139,7 @@ export default function QuestionPage() {
                 whileTap={{ scale: 0.95 }}
                 className="px-12 py-4 text-2xl font-semibold text-gray-700 bg-gradient-to-r from-gray-100 to-gray-200 rounded-full shadow-lg hover:shadow-gray-300/50 transition-shadow min-w-[200px]"
               >
-                Yes
+                Obviously Yes!
               </motion.button>
             </Link>
           </motion.div>

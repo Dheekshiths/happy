@@ -135,7 +135,7 @@ export default function Home() {
                 whileTap={{ scale: 0.95 }}
                 className="px-8 py-4 text-xl font-semibold text-white bg-gradient-to-r from-pink-500 to-purple-600 rounded-full shadow-lg hover:shadow-pink-500/50 transition-shadow"
               >
-                Continue ✨
+                Less gooo! ✨
               </motion.button>
             </Link>
           </motion.div>

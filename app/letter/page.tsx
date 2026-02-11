@@ -48,19 +48,7 @@ export default function LetterPage() {
 
           {/* Letter Content */}
           <div className="relative z-10">
-            {/* Date */}
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.5 }}
-              className="text-right text-sm sm:text-base mb-8 italic"
-              style={{
-                fontFamily: '"Shadows Into Light", cursive',
-                color: '#5a4a3a',
-              }}
-            >
-              February 7th, 2026
-            </motion.p>
+            
 
             {/* Salutation */}
             <motion.h2
@@ -73,7 +61,7 @@ export default function LetterPage() {
                 color: '#4a3a2a',
               }}
             >
-              My Dearest,
+              My Girl,
             </motion.h2>
 
             {/* Letter Body - Placeholder */}
@@ -88,19 +76,11 @@ export default function LetterPage() {
               }}
             >
               <p>
-                [Your letter content will go here...]
+                Yaayy!! I'm writting a LETTER to you!! <br></br>I just want to say that I love you so much and I'm really grateful that you came to KP treak man, the way you were, talking, walking, dancing was so fun and you taught my attentions 
               </p>
               
               <p>
-                [Add your heartfelt message...]
-              </p>
-              
-              <p>
-                [Express your feelings...]
-              </p>
-              
-              <p>
-                [Continue your thoughts...]
+                I laugh around you, feel comfortable with and sleep off :) <br></br> Wish you the best in future harshiiiiiii!!!!
               </p>
             </motion.div>
 
@@ -127,7 +107,7 @@ export default function LetterPage() {
                   color: '#4a3a2a',
                 }}
               >
-                [Your Name]
+                [Dheekshith]
               </p>
             </motion.div>
 

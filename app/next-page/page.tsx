@@ -212,7 +212,7 @@ export default function NextPage() {
                         fontFamily: '"Shadows Into Light", cursive',
                       }}
                     >
-                      Yes! 💕
+                      Yes!
                     </motion.button>
 
                     {/* No Button - Moving */}
@@ -256,6 +256,7 @@ export default function NextPage() {
                         color: '#5a4a3a',
                       }}
                     >
+                      I know you would say yes!hehehehe <br></br>
                       See you on the 14th! ❤️
                     </p>
                   </motion.div>
